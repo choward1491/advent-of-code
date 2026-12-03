@@ -1,0 +1,5 @@
+/Users/cjh/Documents/code/advent-of-code/2026/cmake-build-debug/CMakeFiles/day1.dir
+/Users/cjh/Documents/code/advent-of-code/2026/cmake-build-debug/CMakeFiles/day2.dir
+/Users/cjh/Documents/code/advent-of-code/2026/cmake-build-debug/CMakeFiles/day3.dir
+/Users/cjh/Documents/code/advent-of-code/2026/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/cjh/Documents/code/advent-of-code/2026/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.31)
+project(2026)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(day1
+               day1/solution.cpp)
+
+add_executable(day2
+               day2/solution.cpp)
+
+add_executable(day3 day3/solution.cpp)
