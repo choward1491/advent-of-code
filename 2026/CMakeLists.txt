@@ -16,3 +16,5 @@ add_executable(day3 day3/solution.cpp)
 add_executable(day4 day4/solution.cpp)
 
 add_executable(day5 day5/solution.cpp)
+
+add_executable(day6 day6/solution.cpp)
