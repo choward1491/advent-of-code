@@ -25,3 +25,5 @@ target_include_directories(day7 PRIVATE ${ARMADILLO_INCLUDE_DIRS})
 target_link_libraries(day7 PRIVATE ${ARMADILLO_LIBRARIES})
 
 add_executable(day8 day8/solution.cpp)
+
+add_executable(day9 day9/solution.cpp)
